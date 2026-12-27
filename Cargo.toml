@@ -1,0 +1,20 @@
+[package]
+name = "gitbloom"
+version = "0.1.0"
+description = "Turn a git history into a short video"
+license = "MIT"
+readme = "README.md"
+rust-version = "1.90"
+edition = "2024"
+
+[dependencies]
+ab_glyph = "0.2"
+epaint_default_fonts = "0.38.1"
+mp4 = "0.14"
+openh264 = "0.9"
+tiny-skia = "0.12"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
